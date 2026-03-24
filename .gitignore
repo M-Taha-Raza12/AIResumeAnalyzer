@@ -1,0 +1,18 @@
+# Python
+backend/__pycache__/
+backend/.env
+backend/*.pyc
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
